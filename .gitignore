@@ -1,0 +1,13 @@
+# Оригиналы фото с рабочего стола — на сайте не нужны (22 МБ)
+Viva Девичник by Viki &Poli/
+Прошлый девичник/
+
+# Локальный сервер
+serve.cmd
+serve-hidden.vbs
+serve.log
+
+# Системное
+Thumbs.db
+desktop.ini
+.DS_Store
